@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{11FDF73D-AC31-410A-BE90-DC28F5C18D8B}|bibliya\\bibliya.vcxproj|C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\bibliya\\bibliya.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{11FDF73D-AC31-410A-BE90-DC28F5C18D8B}|bibliya\\bibliya.vcxproj|solutionrelative:bibliya\\bibliya.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11FDF73D-AC31-410A-BE90-DC28F5C18D8B}|bibliya\\bibliya.vcxproj|C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\bibliya\\Library.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{11FDF73D-AC31-410A-BE90-DC28F5C18D8B}|bibliya\\bibliya.vcxproj|solutionrelative:bibliya\\Library.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11FDF73D-AC31-410A-BE90-DC28F5C18D8B}|bibliya\\bibliya.vcxproj|C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\bibliya\\Library.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{11FDF73D-AC31-410A-BE90-DC28F5C18D8B}|bibliya\\bibliya.vcxproj|solutionrelative:bibliya\\Library.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11FDF73D-AC31-410A-BE90-DC28F5C18D8B}|bibliya\\bibliya.vcxproj|C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\bibliya\\Book.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{11FDF73D-AC31-410A-BE90-DC28F5C18D8B}|bibliya\\bibliya.vcxproj|solutionrelative:bibliya\\Book.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11FDF73D-AC31-410A-BE90-DC28F5C18D8B}|bibliya\\bibliya.vcxproj|C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\bibliya\\Book.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{11FDF73D-AC31-410A-BE90-DC28F5C18D8B}|bibliya\\bibliya.vcxproj|solutionrelative:bibliya\\Book.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 205,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{4a9b7e51-aa16-11d0-a8c5-00a0c921a4d2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Library.h",
+              "DocumentMoniker": "C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\bibliya\\Library.h",
+              "RelativeDocumentMoniker": "bibliya\\Library.h",
+              "ToolTip": "C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\bibliya\\Library.h",
+              "RelativeToolTip": "bibliya\\Library.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-19T14:35:39.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Book.h",
+              "DocumentMoniker": "C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\bibliya\\Book.h",
+              "RelativeDocumentMoniker": "bibliya\\Book.h",
+              "ToolTip": "C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\bibliya\\Book.h",
+              "RelativeToolTip": "bibliya\\Book.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-19T14:35:38.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Library.cpp",
+              "DocumentMoniker": "C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\bibliya\\Library.cpp",
+              "RelativeDocumentMoniker": "bibliya\\Library.cpp",
+              "ToolTip": "C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\bibliya\\Library.cpp",
+              "RelativeToolTip": "bibliya\\Library.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-19T14:35:37.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Book.cpp",
+              "DocumentMoniker": "C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\bibliya\\Book.cpp",
+              "RelativeDocumentMoniker": "bibliya\\Book.cpp",
+              "ToolTip": "C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\bibliya\\Book.cpp",
+              "RelativeToolTip": "bibliya\\Book.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-19T14:35:37.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "bibliya.cpp",
+              "DocumentMoniker": "C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\bibliya\\bibliya.cpp",
+              "RelativeDocumentMoniker": "bibliya\\bibliya.cpp",
+              "ToolTip": "C:\\Users\\kats1\\Desktop\\puzikov-mega-library-main\\bibliya\\bibliya.cpp",
+              "RelativeToolTip": "bibliya\\bibliya.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-19T14:35:36.715Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
